@@ -384,7 +384,12 @@
 
   function schedulePush() {
     if (!signedIn()) {
-      setStatus('Changes are saved in this browser. Press Update student data to sign in and save them to Drive.', 'warn');
+      setStatus(
+        CFG.googleClientId
+          ? 'Saved in this browser. Press Update student data to sign in and save to Drive.'
+          : 'Saved in this browser. Google Drive sync starts once the client ID is added.',
+        'warn'
+      );
       return;
     }
     setStatus('Saving to Drive…');
