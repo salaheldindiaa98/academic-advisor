@@ -1,6 +1,4 @@
-# Etcetera — academic advising workspace
-
-There is always more. Learn the way you already scroll.
+# Academic Advisor — enrollment, CGPA and graduation planning
 
 A single-page advising workspace for the Galala pharmacy (PharmD) programme. It answers four questions for a student:
 
