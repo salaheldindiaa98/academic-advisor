@@ -1,0 +1,54 @@
+/* Student data panel — matches the app's palette */
+.ds-panel{
+  background:#fff;
+  border:1px solid var(--line,#dce5e9);
+  border-top:3px solid var(--teal,#087e83);
+  border-radius:14px;
+  padding:18px 20px;
+  margin:14px 0 18px;
+  box-shadow:0 1px 0 rgba(21,45,58,.03);
+}
+.ds-top{display:flex;gap:18px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.ds-copy{min-width:260px;flex:1}
+.ds-eyebrow{font-size:10px;font-weight:800;letter-spacing:1.6px;color:var(--teal,#087e83);text-transform:uppercase}
+.ds-title{font-size:19px;margin:4px 0 6px;color:var(--ink,#152d3a)}
+.ds-line{margin:0;color:var(--muted,#5e717c);font-size:13px;max-width:62ch}
+.ds-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ds-btn{
+  font:inherit;font-size:13px;font-weight:650;
+  padding:10px 14px;border-radius:9px;
+  border:1px solid var(--line,#dce5e9);background:#fff;color:var(--ink,#152d3a);
+  cursor:pointer;
+}
+.ds-btn:hover{border-color:var(--teal,#087e83);color:var(--teal,#087e83)}
+.ds-primary{background:var(--teal,#087e83);border-color:var(--teal,#087e83);color:#fff}
+.ds-primary:hover{background:#066b70;color:#fff}
+.ds-primary:disabled{opacity:.6;cursor:progress}
+.ds-status{margin-top:12px;font-size:13px;color:var(--muted,#5e717c);line-height:1.45}
+.ds-status.ok{color:#197746}
+.ds-status.warn{color:#956009}
+.ds-status.bad{color:var(--red,#b73545)}
+.ds-advisors{margin-top:12px;border-top:1px solid var(--line,#dce5e9);padding-top:10px}
+.ds-advisors summary{cursor:pointer;font-size:13px;font-weight:650;color:var(--ink,#152d3a)}
+.ds-advisors-body{padding-top:10px}
+.ds-email-list{list-style:none;margin:0 0 10px;padding:0;font-size:13px}
+.ds-email-list li{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line,#dce5e9)}
+.ds-email-list button{font:inherit;font-size:12px;border:0;background:none;color:var(--red,#b73545);cursor:pointer;padding:0}
+.ds-empty{color:var(--muted,#5e717c)}
+.ds-add-row{display:flex;gap:8px;flex-wrap:wrap}
+.ds-add-row input{font:inherit;font-size:13px;padding:9px 11px;border:1px solid #bfcdd4;border-radius:7px;min-width:220px}
+.ds-hint{font-size:12px;color:var(--muted,#5e717c);margin:8px 0 0;max-width:70ch}
+.ds-blocked-card{
+  max-width:620px;margin:40px auto;padding:26px 28px;background:#fff;
+  border:1px solid var(--line,#dce5e9);border-top:3px solid var(--red,#b73545);border-radius:14px;
+  font-size:14px;color:var(--ink,#152d3a);
+}
+.ds-blocked-card h2{margin:0 0 10px;font-size:20px}
+.ds-blocked-card p{margin:0 0 10px;color:var(--muted,#5e717c)}
+main.app-shell.ds-blocked{display:none}
+@media(max-width:700px){
+  .ds-panel{padding:15px 15px;margin:12px 0 14px}
+  .ds-actions{width:100%}
+  .ds-btn{flex:1 1 100%;text-align:center}
+  .ds-add-row input{min-width:0;flex:1 1 100%}
+}
